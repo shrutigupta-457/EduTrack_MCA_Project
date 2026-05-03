@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block title %}Login - NexusApp{% endblock %}
+
+{% block content %}
+<div class="form-container glass" style="max-width: 500px; margin: 0 auto;">
+    <header class="form-header">
+        <h2 class="page-title" style="font-size: 1.8rem;">Welcome Back</h2>
+        <p class="page-subtitle">Login to access your dashboard.</p>
+    </header>
+
+    {% with messages = get_flashed_messages(category_filter=["error"]) %}
+        {% if messages %}
+            {% for message in messages %}
+                <div class="alert alert-error" style="color: #ef4444; margin-bottom: 1rem; text-align: center;">{{ message }}</div>
+            {% endfor %}
+        {% endif %}
+    {% endwith %}
+
+    <form action="{{ url_for('login') }}" method="POST" class="custom-form">
+        <div class="form-group">
+            <label for="login_username">Username or Email</label>
+            <input type="text" id="login_username" name="login_username" required autocomplete="username">
+        </div>
+        <div class="form-group">
+            <label for="login_password">Password</label>
+            <input type="password" id="login_password" name="login_password" required autocomplete="current-password">
+        </div>
+        <button type="submit" class="btn-primary" style="width: 100%; margin-top: 1rem;">Login</button>
+    </form>
+    
+    <div style="text-align: center; margin-top: 2rem; color: var(--text-secondary); font-size: 0.95rem;">
+        Don't have an account? <a href="{{ url_for('register') }}" style="color: var(--accent-primary); text-decoration: none; font-weight: 600;">Register here</a>
+    </div>
+</div>
+{% endblock %}

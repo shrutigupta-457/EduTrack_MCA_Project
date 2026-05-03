@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "username": "admin",
+        "password": "scrypt:32768:8:1$7N2nJ7u4lT8lO4v5$8e4f1a0e1c0c5a2c4e3b7a5d3f8a4e1d1b7a2d4c0c1e8a9d1b7a4e6f2c0d8b4e1d3f9a7e6d2b4a5d8f1e2c9a6b3d4f8e7c1a9d4b5e2f6c0a8d4b7e1f9c3a6b2d",
+        "email": "admin@nexusapp.com"
+    },
+    {
+        "id": 2,
+        "username": "suru",
+        "email": "dgyge@dcsg.com",
+        "password": "scrypt:32768:8:1$E8FKJHXchiDxEVk9$bd8029d7233e3e5300a31ef92d669ea310229f499229fc879d0456c9a57ec115c2e471765085491a55d4557fb541e06e15d083fd9e2d0d64c8d658fde7a2e755"
+    },
+    {
+        "id": 3,
+        "username": "Rashmi",
+        "email": "rashmi@gmail.com",
+        "password": "scrypt:32768:8:1$69UdDeyk8R8c7Xta$bec57126327cb8ba7e9d2814f2129597f765f23e5a8cba5615a8ad7061f2c681980a9cd7ad841aa24888edbc75dff05539d6f26fde464bb594c325f63c0284e0"
+    }
+]

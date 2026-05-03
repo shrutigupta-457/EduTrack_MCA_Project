@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}About - NexusApp{% endblock %}
+
+{% block content %}
+<div class="form-container glass" style="max-width: 800px;">
+    <header class="form-header">
+        <h1 class="page-title">About NexusApp</h1>
+        <p class="page-subtitle">Learn more about our mission and technology.</p>
+    </header>
+
+    <div class="about-content" style="line-height: 1.8; color: var(--text-secondary);">
+        <p style="margin-bottom: 1.5rem;">NexusApp is a premium task management application designed to provide a seamless and visually stunning experience for data manipulation and tracking. Built with the belief that productivity tools shouldn't look boring, we've integrated modern glassmorphism aesthetics with robust backend functionality.</p>
+        
+        <h3 style="color: var(--text-primary); margin-bottom: 0.5rem; font-size: 1.2rem;">Technology Stack</h3>
+        <ul style="margin-bottom: 1.5rem; padding-left: 1.5rem;">
+            <li><strong>Backend:</strong> Python & Flask</li>
+            <li><strong>Templating:</strong> Jinja2</li>
+            <li><strong>Frontend:</strong> Vanilla CSS with CSS Variables & Grid</li>
+            <li><strong>Storage:</strong> Local JSON Flat-files</li>
+        </ul>
+
+        <h3 style="color: var(--text-primary); margin-bottom: 0.5rem; font-size: 1.2rem;">Security</h3>
+        <p>User passwords are encrypted using Werkzeug's security features, ensuring your credentials are kept safe. Sessions are securely signed using Flask's internal session management.</p>
+    </div>
+</div>
+{% endblock %}

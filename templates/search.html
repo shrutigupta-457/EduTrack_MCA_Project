@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block title %}Search Tasks - NexusApp{% endblock %}
+
+{% block content %}
+<header class="page-header">
+    <h1 class="page-title">Search Students</h1>
+    <p class="page-subtitle">Find students by name or course.</p>
+</header>
+
+<div class="form-container glass" style="max-width: 800px; margin-bottom: 3rem;">
+    <form action="{{ url_for('search') }}" method="GET" class="custom-form" style="display: flex; gap: 1rem;">
+        <input type="text" name="q" value="{{ query }}" placeholder="Search query..." style="flex: 1;" autocomplete="off">
+        <button type="submit" class="btn-primary">Search</button>
+    </form>
+</div>
+
+{% if query %}
+    <h3 style="margin-bottom: 1.5rem;">Results for "{{ query }}"</h3>
+    <div class="grid-container">
+        {% if results %}
+            {% for item in results %}
+            <div class="card glass">
+                <div class="card-header">
+                    <span class="status" style="font-size: 0.75rem; padding: 0.4rem 1rem; border-radius: 50px; font-weight: 700; background: rgba(59, 130, 246, 0.1); color: #3b82f6;">{{ item.course }}</span>
+                </div>
+                <h2 class="card-title">{{ item.name }}</h2>
+                <div style="display: flex; gap: 1rem; margin-bottom: 1rem;">
+                    <p class="card-desc">Marks: {{ item.marks }}</p>
+                    <p class="card-desc">Attendance: {{ item.attendance }}%</p>
+                </div>
+                <a href="{{ url_for('edit_item', item_id=item.id) }}" class="btn-secondary mt-4" style="text-align: center;">View/Edit</a>
+            </div>
+            {% endfor %}
+        {% else %}
+            <div class="empty-state glass">
+                <p>No students found matching your query.</p>
+            </div>
+        {% endif %}
+    </div>
+{% endif %}
+
+{% endblock %}

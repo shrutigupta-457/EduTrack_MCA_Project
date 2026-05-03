@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "name": "Shruti Gupta",
+        "course": "Master of Computer Application",
+        "marks": 89,
+        "attendance": 96
+    },
+    {
+        "id": 2,
+        "name": "Swati Gupta",
+        "course": "CA",
+        "marks": 99,
+        "attendance": 100
+    },
+    {
+        "id": 3,
+        "name": "Kaushik Gupta",
+        "course": "CA",
+        "marks": 87,
+        "attendance": 90
+    }
+]

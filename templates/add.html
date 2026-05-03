@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}Add Task - NexusApp{% endblock %}
+
+{% block content %}
+<div class="form-container glass">
+    <header class="form-header">
+        <h1 class="page-title">Add New Student</h1>
+        <p class="page-subtitle">Add details for your new student below.</p>
+    </header>
+
+    <form action="{{ url_for('add_item') }}" method="POST" class="custom-form">
+        <div class="form-group">
+            <label for="name">Student Name</label>
+            <input type="text" id="name" name="name" required placeholder="e.g. John Doe" autocomplete="off">
+        </div>
+
+        <div class="form-group">
+            <label for="course">Course / Subject</label>
+            <input type="text" id="course" name="course" required placeholder="e.g. Mathematics" autocomplete="off">
+        </div>
+
+        <div style="display: flex; gap: 1.5rem;">
+            <div class="form-group" style="flex: 1;">
+                <label for="marks">Marks (Out of 100)</label>
+                <input type="number" id="marks" name="marks" required min="0" max="100" placeholder="e.g. 85">
+            </div>
+
+            <div class="form-group" style="flex: 1;">
+                <label for="attendance">Attendance (%)</label>
+                <input type="number" id="attendance" name="attendance" required min="0" max="100" placeholder="e.g. 90">
+            </div>
+        </div>
+
+        <div class="form-actions">
+            <a href="{{ url_for('dashboard') }}" class="btn-secondary">Cancel</a>
+            <button type="submit" class="btn-primary">Save Student</button>
+        </div>
+    </form>
+</div>
+{% endblock %}
